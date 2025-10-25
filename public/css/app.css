@@ -1,0 +1,12 @@
+/* Reset muy básico */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial,Helvetica,sans-serif; }
+
+body   { display:flex; flex-direction:column; min-height:100vh; }
+main   { flex:1; padding:2rem; }
+header { background:#0d6efd; padding:1rem; }
+header a { color:#fff; margin-right:1rem; text-decoration:none; }
+footer { background:#f1f1f1; text-align:center; padding:1rem; }
+
+form label  { display:block; margin:.5rem 0; }
+form input, form textarea { width:100%; max-width:400px; padding:.5rem; }
+button { padding:.5rem 1rem; margin-top:.5rem; }
